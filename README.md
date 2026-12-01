@@ -2,6 +2,8 @@
 
 本仓库收录八个 UTF-8 Python 练习文件，由原项目的八章 Notebook 导出，包含本地练习修改。原有注释随代码保留。Notebook 的讲解、公式和练习转为 Python 注释，按原顺序与代码穿插排列。
 
+[番外五讲练习、参考代码与运行入口](extras/PRACTICE.md)
+
 来源：[ThreshoLdnnis/Quant-for-babies](https://github.com/ThreshoLdnnis/Quant-for-babies/tree/main/notebooks)。
 
 来源版本：[`711ca83a82f6f1bb1745c6ca28c1ed3ecd2a97bd`](https://github.com/ThreshoLdnnis/Quant-for-babies/commit/711ca83a82f6f1bb1745c6ca28c1ed3ecd2a97bd)。每个 Python 文件开头均附有对应 Notebook 的来源链接和 Git blob SHA。原项目采用 MIT 许可证，见 [LICENSE](LICENSE)。

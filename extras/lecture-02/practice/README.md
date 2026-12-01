@@ -30,6 +30,8 @@
 
 需要 Python 3.10 或以上，SQLite 3.25 或以上。在包含 `lecture02.py` 的本目录运行。
 
+用 Spyder 打开 `lecture02.py` 按 F5，默认运行模拟数据，并自动选一个新的 `work/` 子目录。带参数运行时可以控制输入及输出路径。
+
 ```sh
 python -m pip install -r requirements.txt
 python lecture02.py --demo --output work/demo

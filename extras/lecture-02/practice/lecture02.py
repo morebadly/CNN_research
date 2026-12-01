@@ -13,7 +13,9 @@ from pathlib import Path
 import platform
 import re
 import sqlite3
+import sys
 from tempfile import TemporaryDirectory
+from uuid import uuid4
 
 import pandas as pd
 
@@ -298,7 +300,8 @@ def main() -> None:
     parser.add_argument("--metadata", type=Path, help="--csv 输入的出处和口径 JSON")
     parser.add_argument("--securities", type=Path, help="可选的证券代码和名称 CSV")
     parser.add_argument("--output", type=Path, required=True, help="尚未创建的输出目录")
-    args = parser.parse_args()
+    default_output = HERE / "work" / f"demo-{uuid4().hex[:8]}"
+    args = parser.parse_args(sys.argv[1:] or ["--demo", "--output", str(default_output)])
     if (args.csv is None) != (args.metadata is None):
         parser.error("--csv 和 --metadata 必须一起使用")
     try:
